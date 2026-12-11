@@ -3,7 +3,8 @@ VRO.PartLists = VRO.PartLists or {}
 
   VRO.PartLists.GasTank_All = {
     "Base.PibeEscaladeGasTank2","Base.87fordF700GasTank2","Base.PibeAmarokGasTank2","Base.PibeRaptorGasTank2","Base.PibeHiluxGasTank2","Base.MH_MkIIgastank1","Base.MH_MkIIgastank2","Base.MH_MkIIgastank3","Base.ShermanGasTank2","Base.PibeTRXGasTank2","Base.NormalGasTank1",
-    "Base.NormalGasTank2","Base.NormalGasTank3","Base.NormalGasTank8","Base.U1550LGasTank2","Base.97BushGasTank2","Base.PibeH2GasTank2","Base.PibeH3GasTank2","Base.M35FuelTank2","Base.NivaGasTank1","Base.BigGasTank1","Base.BigGasTank2","Base.BigGasTank3","Base.BigGasTank8",
+    "Base.NormalGasTank2","Base.NormalGasTank3","Base.NormalGasTank8","Base.U1550LGasTank2","Base.97BushGasTank2","Base.PibeH2GasTank2","Base.PibeH3GasTank2","Base.M35FuelTank2","Base.NivaGasTank1","Base.LC76FuelTank","Base.BigGasTank1","Base.BigGasTank2","Base.BigGasTank3",
+    "Base.BigGasTank8",
   }
 
   VRO.PartLists.GasTankSmall_All = {
@@ -117,24 +118,24 @@ VRO.PartLists = VRO.PartLists or {}
     "Base.PibeM3GTRArmorFront3","Base.PibeM5CSArmorWindow3","Base.PibeTRXArmorBullbar2","Base.M911WindshieldArmor","Base.P19AWindshieldArmor","Base.E150WindshieldArmor","Base.E150WindowRearArmor","Base.DG70WindshieldArmor","Base.FireCoachDoorArmor2","Base.M35WindshieldArmor2",
     "Base.CUDAWindshieldArmor","Base.69camaroWindowArmor","Base.87fordB700SideArmor","Base.87fordB700RearArmor","Base.M998_M2_Armor_Camo2","Base.lockMartM577Turret2","Base.93fordCF8000BumperA","Base.cobbM540EngineDoor2","Base.FRCustomRearBumper1","Base.FRCustomRearBumper2",
     "Base.FRCustomRearBumper3","Base.FRStockFrontBumper1","Base.FRStockFrontBumper2","Base.FRStockFrontBumper3","Base.PibeCivicArmorDoor1","Base.PibeCivicArmorRear1","Base.PibeDakarArmorRear2","Base.PibeF40ArmorWindow1","Base.PibeH2ArmorBullbar2","Base.PibeH3ArmorBullbar2",
-    "Base.PibeM3GTRArmorDoor3","Base.PibeM3GTRArmorRear3","Base.PibeM5CSArmorFront3","Base.R32RearWindowArmor","Base.M923GuntruckArmor1","Base.U1550LWindowArmor2","Base.67gt500WindowArmor","Base.FROffroadBumperBar","Base.FRStockRearBumper1","Base.FRStockRearBumper2",
-    "Base.FRStockRearBumper3","Base.PibeF40ArmorFront1","Base.PibeM5CSArmorDoor3","Base.PibeM5CSArmorRear3","Base.PotomacFrontArmor","Base.DeathMustangHood3","Base.DeathMustangDoor3","Base.97BushEngineDoor2","Base.89volvo240Louver1","Base.FRPoliceBumperBar","Base.M923DoorArmor1",
-    "Base.PibeF40ArmorDoor1","Base.PibeF40ArmorRear1","Base.M35A2DoorArmor1","Base.M35WindowArmor2","Base.EngineM113Door8","Base.EngineM113Door1","Base.EngineM113Door2","Base.EngineM113Door3","Base.M923EngineDoor2","Base.P19AEngineDoor2","Base.M911EngineDoor2","Base.R32BumperA",
-    "Base.V300EngineDoor2","Base.FJ75DoorArmor2","Base.R32BumperRearA","Base.R32SideskirtsA","Base.ShermanTurret2","Base.M12EngineDoor2","Base.M923HardCover1","Base.M35DoorArmor2","Base.CUDADoorArmor",
+    "Base.PibeM3GTRArmorDoor3","Base.PibeM3GTRArmorRear3","Base.PibeM5CSArmorFront3","Base.LC76WindscreenVisor","Base.R32RearWindowArmor","Base.M923GuntruckArmor1","Base.U1550LWindowArmor2","Base.67gt500WindowArmor","Base.FROffroadBumperBar","Base.FRStockRearBumper1",
+    "Base.FRStockRearBumper2","Base.FRStockRearBumper3","Base.PibeF40ArmorFront1","Base.PibeM5CSArmorDoor3","Base.PibeM5CSArmorRear3","Base.PotomacFrontArmor","Base.DeathMustangHood3","Base.DeathMustangDoor3","Base.97BushEngineDoor2","Base.89volvo240Louver1","Base.M35DoorArmor2",
+    "Base.FRPoliceBumperBar","Base.PibeF40ArmorDoor1","Base.PibeF40ArmorRear1","Base.LC76WindowArmour","Base.M35A2DoorArmor1","Base.M35WindowArmor2","Base.EngineM113Door8","Base.EngineM113Door1","Base.EngineM113Door2","Base.EngineM113Door3","Base.M923EngineDoor2",
+    "Base.P19AEngineDoor2","Base.M911EngineDoor2","Base.V300EngineDoor2","Base.M923DoorArmor1","Base.FJ75DoorArmor2","Base.R32BumperRearA","Base.R32SideskirtsA","Base.ShermanTurret2","Base.M12EngineDoor2","Base.M923HardCover1","Base.CUDADoorArmor","Base.R32BumperA",
   }
 
   VRO.PartLists.WoodParts_All = {
     "Base.89volvo245WagonBackWindowArmorW","Base.89volvo244SedanBackWindowArmorW","Base.89volvo240WindshieldRearArmorW","Base.85gmBbodyWagonBackWindowArmorW","Base.85gmBbodyWindshieldRearArmorW","Base.91geoMetroWindshieldRearArmor","Base.E150MysteryMachineSurfboards2",
     "Base.89volvo240FrontWindowArmorW","Base.85gmBbodyFrontWindowArmorW","Base.89volvo240WindshieldArmorW","Base.89volvo240RearWindowArmorW","Base.91geoMetroFrontWindowArmor","Base.85gmBbodyWindshieldArmorW","Base.85gmBbodyRearWindowArmorW","Base.91geoMetroWindshieldArmor",
     "Base.91geoMetroRearWindowArmor","Base.93chevySilveradoStakes2","Base.pzkTruckSideWoodboards2","Base.91geoMetroRoofrack0","USMIL.Crate0militaryOpen","Base.69MustangCratesApoc","Base.M923FlatbedStakes1","Base.97BushRoofStorage0","Base.69MustangBoxesApoc","Base.M35A2Stakes1",
-    "Base.RoofCrateStorage2","USMIL.Crate0military","Base.FRBedSideBoards","Base.M35A2Stakes3","USMIL.Crate0Open","USMIL.Crate0",
+    "Base.LC76RecoveryBoards","Base.RoofCrateStorage2","Base.LC76RoofPlatform","USMIL.Crate0military","Base.FRBedSideBoards","Base.M35A2Stakes3","USMIL.Crate0Open","USMIL.Crate0",
   }
 
   VRO.PartLists.SmallTrunk_All = {
     "Base.76chevyCseriesWreckerMountRight","Base.76chevyCseriesWreckerMountLeft","Base.87chevySuburbanSideStorage2","Base.76chevyKseriesToolbox2","Base.70chevelleSideStorage2","Base.87fordB700SmallTrunk2","Base.92vwGolfMk2TrunkFlap1","Base.89trooperTrunkSmall2",
     "Base.93chevyK3500toolbox2","Base.KI5trailersToolBox2","Base.63Type2VanToolbox1","Base.93fordF350Toolbox2","Base.04dodgeRamToolbox2","Base.93townCarMiniBar1","Base.69miniTrunkSmall1","Base.80manKat1Storage2","Base.FRSmallCargoTrunk","Base.FRSideContainer","Base.FRTinyTrunk1",
     "Base.PibeDakarSpare2","Base.VanSeatsTrunk2","Base.FRSmallTrunk1","Base.FRSmallTrunk2","Base.FRSmallTrunk3","Base.FRSmallTrunk8","Base.FRTinyTrunk2","Base.FRTinyTrunk3","Base.FRTinyTrunk8","ATA2.ATA150Trunk1","ATA2.ATA150Trunk2","ATA2.ATA150Trunk3","Base.M911Toolbox2",
-    "Base.FRSmallTrunk","Base.SmallTrunk1","Base.SmallTrunk3","Base.SmallTrunk2","ATA2.ATA150Trunk","Base.FRTinyTrunk",
+    "Base.FRSmallTrunk","Base.SmallTrunk1","Base.SmallTrunk3","Base.SmallTrunk2","ATA2.ATA150Trunk","Base.FRTinyTrunk","Base.LC76SideBox",
   }
 
   VRO.PartLists.Trunk_All = {
@@ -294,11 +295,11 @@ VRO.PartLists = VRO.PartLists or {}
     "Base.ECTO1tire1_Item","Base.AxleModernTire2","Base.85gmBbodyTire5b","Base.93corvetteTire3","Base.84corvetteTire3","Base.70ChevelleTire3","Base.PibeAmarokTire2","Base.PibeFalconTire1","Base.PibeRaptorTire2","Base.04dodgeRamTire2","Base.70buickGSXTire3","Base.79camaroAPTire2",
     "Base.93fordF450Tire2","Base.OldScooterTire","Base.KZ1KmodernTire","Base.KZ1KnormalTire","Base.Shubert38Tire1","Base.BuggyTireRear3","Base.89trooperTire2","Base.93townCarTire1","Base.63vwStockTire1","Base.1988fuegoTire3","Base.90bmwE30mTire3","Base.85gmBbodyTire0",
     "Base.85gmBbodyTire1","Base.85gmBbodyTire2","Base.85gmBbodyTire3","Base.85gmBbodyTire4","Base.85gmBbodyTire5","Base.85gmBbodyTire6","Base.91fordLTDTire1","Base.DoubleOldTire2","Base.69chargerTire3","Base.95imprezaTire3","Base.85gmBbodyTire7","Base.OldOffroadTire",
-    "Base.PibeF40TireLB1","Base.PibeHiluxTire2","Base.PibeM3GTRTire3","Base.70olds422Tire3","Base.85clubManTire1","Base.LassiterTire1","Base.fordCVPITire1","Base.CamaroSStire3","Base.67gt500eTire3","Base.90bmwE30Tire3","Base.84jeepXJTire2","Base.92jeepYJTire2","Base.NormalTire1",
-    "Base.98stageaTire3","Base.Tire_8_LugsB2","Base.Tire_8_LugsC2","Base.69miniTirePS1","Base.79camaroTire3","Base.90gmcOEMTire1","Base.PibeM5CSTire3","Base.OldCycleTire","Base.DodgeRTtire3","Base.VN125oldTire","Base.PotomacTire1","Base.SS100oldTire","Base.ZNL50oldTire",
-    "Base.91rangeTire2","Base.67gt500Tire3","Base.Tire_8_Lugs2","Base.ClassicTire1","Base.ClassicTire2","Base.ClassicTire3","Base.PibeTRXTire2","Base.ModernTire1","Base.NormalTire2","Base.ModernTire2","Base.NormalTire3","Base.ModernTire3","Base.NormalTire8","Base.ModernTire8",
-    "Base.OldCartTire","Base.KZ1KoldTire","Base.FuturaTire3","Base.CulverTire1","Base.69miniTire1","Base.PibeH2Tire2","Base.PibeH3Tire2","Base.OldATVTire","Base.ECTO1tire1","Base.ECTO1tire2","Base.CivicTire1","Base.E150Tire2","Base.NivaTire1","Base.CUDAtire3","Base.113hTire1",
-    "Base.OldTire2","Base.OldTire3","Base.OldTire8","Base.R32Tire0","Base.R32Tire1","Base.R32Tire2","Base.R32TireA",
+    "Base.PibeF40TireLB1","Base.PibeHiluxTire2","Base.PibeM3GTRTire3","Base.70olds422Tire3","Base.85clubManTire1","Base.LC76SteelTyre2","Base.LassiterTire1","Base.fordCVPITire1","Base.CamaroSStire3","Base.67gt500eTire3","Base.90bmwE30Tire3","Base.84jeepXJTire2","Base.OldATVTire",
+    "Base.92jeepYJTire2","Base.98stageaTire3","Base.Tire_8_LugsB2","Base.Tire_8_LugsC2","Base.69miniTirePS1","Base.79camaroTire3","Base.90gmcOEMTire1","Base.PibeM5CSTire3","Base.OldCycleTire","Base.DodgeRTtire3","Base.VN125oldTire","Base.PotomacTire1","Base.SS100oldTire",
+    "Base.ZNL50oldTire","Base.91rangeTire2","Base.67gt500Tire3","Base.Tire_8_Lugs2","Base.ClassicTire1","Base.ClassicTire2","Base.ClassicTire3","Base.PibeTRXTire2","Base.NormalTire1","Base.ModernTire1","Base.NormalTire2","Base.ModernTire2","Base.NormalTire3","Base.ModernTire3",
+    "Base.NormalTire8","Base.ModernTire8","Base.OldCartTire","Base.KZ1KoldTire","Base.FuturaTire3","Base.CulverTire1","Base.69miniTire1","Base.PibeH2Tire2","Base.PibeH3Tire2","Base.ECTO1tire1","Base.ECTO1tire2","Base.CivicTire1","Base.E150Tire2","Base.NivaTire1","Base.CUDAtire3",
+    "Base.113hTire1","Base.OldTire2","Base.OldTire3","Base.OldTire8","Base.R32Tire0","Base.R32Tire1","Base.R32Tire2","Base.R32TireA",
   }
 
   VRO.PartLists.MilitaryTire_All = {
@@ -453,7 +454,7 @@ VRO.PartLists = VRO.PartLists or {}
   VRO.PartLists.Light_All = {
     "Base.87toyotaCorollaAE92truenoPopupLights3","Base.91nissan240sxTaillightsMod3","Base.78lamboCountachPopupLights3","Base.87chevySuburbanRoofLights2","Base.76chevyKseriesRoofLights2","Base.fordCVPIpoliceSearchlight","Base.91nissan240sxPopupLights3","Base.PibeDakarRoofLights2",
     "Base.87toyotaMR2PopupLights3","Base.93chevyK3500rooflights2","Base.69chargerDaytonaLights3","Base.82firebirdPopupLights3","Base.84corvettePopupLights3","Base.93fordF350RoofLights2","Base.87fordF700RoofLights2","Base.65bansheePopupLights3","Base.04dodgeRamRoofLights2",
-    "Base.82porsche911SCfogs","Base.70fordEscortLights","Base.92jeepYJLightbar2","Base.LightBulb",
+    "Base.82porsche911SCfogs","Base.70fordEscortLights","Base.92jeepYJLightbar2","Base.LC76DrivingLights","Base.LC76WorkLights","Base.LightBulb",
  }
 
   VRO.PartLists.MiscElectronics_All = {
@@ -529,7 +530,7 @@ VRO.PartLists = VRO.PartLists or {}
     "Base.BumperRearCivic1","Base.E150FrontBumper2","Base.P19ABumperFront0","Base.97BushBullbarSAS","Base.PibeF40Diffuser1","Base.PibeF40Splitter1","Base.Int4700Bullbar2","Base.DG70RearBumper0","Base.DG70RearBumperA","Base.DG70RearBumperB","Base.DG70RearBumperC",
     "Base.89BroncoBarrier","Base.CUDARearBumper0","Base.CUDARearBumperA","Base.CytAstra89Bull1","Base.CytMercEvoBull3","Base.90bmwE30Bullbar","Base.E150RearBumper2","Base.P19ABumperRear0","Base.PibeTRXRollBar2","Base.R32BumperRear0","Base.R32BumperRear1","Base.R32BumperRear2",
     "Base.R32BumperRear3","Base.M998_Bull_Bar2","Base.PibeH3RollBar2","Base.ECTO1BumperA","Base.M35A2Bumper1","Base.M35A2Grille1","Base.W460Bullbar2","Base.W460Bullbar3","Base.W460BullbarM","Base.FJ75Bullbar2","Base.M923Bumper1","Base.M923Bumper2","Base.U1550LBull2",
-    "Base.M35Bumper2","Base.K5Bullbar2","Base.R32Bumper0","Base.R32Bumper1","Base.R32Bumper2","Base.R32Bumper3","Base.FRRollcage",
+    "Base.LC76BullBar","Base.LC76RearBar","Base.M35Bumper2","Base.K5Bullbar2","Base.R32Bumper0","Base.R32Bumper1","Base.R32Bumper2","Base.R32Bumper3","Base.FRRollcage",
   }
 
   VRO.PartLists.SaddlebagsHard_All = {
@@ -543,7 +544,7 @@ VRO.PartLists = VRO.PartLists or {}
     "Base.90bmwE30CabrioRoofLid3","Base.85gmBbodyVinylRoofBlue","Base.74amgeneralM151A2Tarp2","Base.PibeLancerLiveryDAMD3","Base.66pontiacLeMansRoof0","Base.89defenderTarpCover2","Base.PibeLancerLiveryAPR3","Base.PibeLancerLiveryNFS3","Base.M923SoftCover2_Item","Base.M35A2Tarp3",
     "Base.93fordF350BedCover2","Base.90bmwE30CabrioRoof3","Base.86chevyCUCVBedTarp2","Base.65bansheeVinylRoof3","Base.PibeEscaladeVinyl32","Base.M35FrontSoftTop2","Base.KI5trailersTarp2","Base.92jeepYJSoftTop2","Base.PibeDakarLivery2","Base.PibeM3GTRLivery3","Base.IFAVFrontTop2",
     "Base.M35A2SoftCover2","Base.PibeF40VinylLB1","Base.80manKat1Tarp2","Base.FRRoofConSoft1","Base.FRRoofConSoft2","Base.FRRoofConSoft3","Base.SL500SoftTop3","Base.pzkTruckTarp2","Base.PibeH3Vinyl32","Base.IFAVRearTop2","Base.KI5CamperMat","Base.FRBedCapSoft","Base.CJ7softtop2",
-    "Base.U1550LTarp2","Base.DG70RTRoof0","Base.M1008Tarp2","Base.M1082Tarp2","Base.M35Tarp2",
+    "Base.U1550LTarp2","Base.DG70RTRoof0","Base.M1008Tarp2","Base.M1082Tarp2","Base.LC76Awning","Base.M35Tarp2",
   }
 
   VRO.PartLists.Panels_All = {
@@ -567,18 +568,19 @@ VRO.PartLists = VRO.PartLists or {}
     "Base.79camaroGhostSpoiler3","Base.93chevyTailgatePanel2","Base.69fordMustangSpoiler3","Base.V300frontLightGuards2","Base.FRPerformanceSideStep","Base.PibeLancerSpoilerAPR3","Base.PibeLancerSpoilerNFS3","Base.PibeMustangKitJewels3","Base.70oldsCutlassSpoiler3",
     "Base.70buickGS455FrontLip3","Base.93chevySuburbanVisor2","Base.93fordF450toolboxLid2","Base.87toyotaMR2Mudflaps3","Base.KI5trailersMudflaps2","Base.89volvo240LipFrontA1","Base.89volvo240LipFrontB1","Base.73fordFalconSpoiler0","Base.93fordF150SideSteps2","Base.W460Mudflaps1",
     "Base.93fordF350SideSteps2","Base.70fordEscortMudflaps","Base.84corvetteRoofPanel3","Base.93mustangSVTSpoiler2","Base.V300rearLightGuards2","Base.92vwGolfMk2GrilleGTI","Base.92vwGolfMk2Mudflaps2","Base.FRCustomFenderSkirt1","Base.FRCustomFenderSkirt2","Base.P19AFenderRight2",
-    "Base.FRCustomFenderSkirt3","Base.PibeEscaladeSnorkel2","Base.PibeMustangKitRazor3","Base.PibeMustangKitStock3","Base.70buickGS455Spoiler3","Base.McLarenF1RearWheel3","Base.63Type2VanMudflaps0","Base.93fordF350Mudflaps2","Base.89volvo240Mudflaps1","Base.89defenderMudflaps2",
-    "Base.96lancerEVOSpoiler3","Base.87toyotaMR2Spoiler3","Base.89volvo240SpoilerA1","Base.89volvo240SpoilerB1","Base.87fordB700StopSign2","Base.68firebirdFrontLip3","Base.68firebirdSpoilerA3","Base.68firebirdSpoilerB3","Base.97BushRightStorage0","Base.98stageaSideskirts3",
-    "Base.89trooperSideSteps2","Base.76chevyCseriesVisor","Base.96saturnSL2Spoiler1","Base.93mustangGTSpoiler1","Base.61shastaCamperWings","Base.IsoContainerAframe2","Base.IsoContainerIframe2","Base.92vwGolfMk2GrilleT1","Base.92vwGolfMk2GrilleT2","Base.92vwGolfMk2Spoiler3",
-    "Base.PibeLancerKitStock3","Base.93fordF450Mudflaps2","Base.97BushRightFender0","Base.63beetleSidesteps0","Base.90bmwE30m3Spoiler3","Base.82firebirdSpoilerA","Base.82firebirdSpoilerB","Base.89defenderSnorkel2","Base.Int4700FrontWheel2","Base.89trooperMudflaps2",
-    "Base.80manKat1Mudflaps2","Base.97BushLeftStorage0","Base.73nissanGTRSpoiler","Base.PibeAmarokSnorkel2","Base.PibeLancerKitDAMD3","Base.PibeLancerKitWide3","Base.PibeChargerBlower3","Base.97BushLeftFender0","Base.ChevyC70TailGate2","Base.91rangeSideSteps2","Base.R32Spoiler0",
-    "Base.77firebirdSpoiler","Base.Int4700RearWheel2","Base.SS100fenderFront3","Base.92jeepYJBodykitA2","Base.92jeepYJBodykitB2","Base.95imprezaSpoiler3","Base.82porsche911SClip","Base.93mustangSpoiler3","Base.93mustangMudflaps","Base.FRWindshieldFrame","Base.PibeM3GTRSpoiler3",
-    "Base.PibeDakarSnorkel2","Base.PibeHiluxSnorkel2","Base.PibeLancerKitAPR3","Base.PibeLancerKitNFS3","Base.P19AFenderRight3","Base.69camaroSpoiler0","Base.63beetleBodykit0","Base.80chevySunVisor2","Base.98stageaSpoiler3","Base.SS100fenderRear3","Base.ZNL50fenderFront",
-    "Base.91rangeMudflaps2","Base.92jeepYJSnorkel2","Base.79camaroSpoiler3","Base.FRNormalSideStep","Base.PibeChargerWing3","Base.PibeCivicSkirts1","Base.P19AFenderLeft1","Base.P19AFenderLeft2","Base.P19ASpareMount1","Base.P19ASpareMount2","Base.91rangeSnorkel2",
-    "Base.ZNL50fenderRear","Base.ZNL50storageBox","Base.M923SpareMount1","Base.KI5CamperAwning","Base.79camaroZ28Lip3","damnCraft.HubcapApoc","Base.PibeDakarSteps2","Base.93fordF350Visor","Base.R32Sideskirts1","Base.R32Sideskirts2","Base.R32Sideskirts3","Base.M35A2Mudflaps1",
-    "Base.97BushMudflaps","Base.M1082Mudflaps2","Base.FRFenderSkirt1","Base.FRFenderSkirt2","Base.FRFenderSkirt3","Base.PibeCivicWing1","Base.PibeH3Snorkel2","Base.PibeF40Flares1","Base.M923Mudflaps1","Base.FROldSideStep","Base.PibeH2Ladder2","Base.CUDASpoiler0",
-    "Base.CUDASpoiler1","Base.M911Mudflaps","Base.W460Bodykit1","Base.W460BodykitM","Base.BigBullHorns","Base.W460SnorkelM","Base.PibeF40Wing1","Base.R32Spoiler1","Base.R32Spoiler2","Base.R32Spoiler3","Base.E150Divider","Base.ZNL50boxLid","Base.FRRoofTTop1","Base.FRRoofTTop2",
-    "Base.FRRoofTTop3","Base.W460Extra2",
+    "Base.FRCustomFenderSkirt3","Base.PibeEscaladeSnorkel2","Base.PibeMustangKitRazor3","Base.PibeMustangKitStock3","Base.70buickGS455Spoiler3","Base.LC76AmbulanceCarrier","Base.LC76RecoveryShackles","Base.McLarenF1RearWheel3","Base.63Type2VanMudflaps0","Base.97BushRightFender0",
+    "Base.93fordF350Mudflaps2","Base.89volvo240Mudflaps1","Base.89defenderMudflaps2","Base.96lancerEVOSpoiler3","Base.87toyotaMR2Spoiler3","Base.89volvo240SpoilerA1","Base.89volvo240SpoilerB1","Base.87fordB700StopSign2","Base.68firebirdFrontLip3","Base.68firebirdSpoilerA3",
+    "Base.68firebirdSpoilerB3","Base.97BushRightStorage0","Base.98stageaSideskirts3","Base.89trooperSideSteps2","Base.76chevyCseriesVisor","Base.96saturnSL2Spoiler1","Base.93mustangGTSpoiler1","Base.61shastaCamperWings","Base.IsoContainerAframe2","Base.IsoContainerIframe2",
+    "Base.92vwGolfMk2GrilleT1","Base.92vwGolfMk2GrilleT2","Base.92vwGolfMk2Spoiler3","Base.PibeLancerKitStock3","Base.93fordF450Mudflaps2","Base.63beetleSidesteps0","Base.90bmwE30m3Spoiler3","Base.82firebirdSpoilerA","Base.82firebirdSpoilerB","Base.89defenderSnorkel2",
+    "Base.Int4700FrontWheel2","Base.89trooperMudflaps2","Base.80manKat1Mudflaps2","Base.97BushLeftStorage0","Base.73nissanGTRSpoiler","Base.PibeAmarokSnorkel2","Base.PibeLancerKitDAMD3","Base.PibeLancerKitWide3","Base.PibeChargerBlower3","Base.LC76Weathershields",
+    "Base.LC76SheriffCarrier","Base.97BushLeftFender0","Base.ChevyC70TailGate2","Base.91rangeSideSteps2","Base.77firebirdSpoiler","Base.Int4700RearWheel2","Base.SS100fenderFront3","Base.92jeepYJBodykitA2","Base.92jeepYJBodykitB2","Base.95imprezaSpoiler3","Base.82porsche911SClip",
+    "Base.93mustangSpoiler3","Base.93mustangMudflaps","Base.FRWindshieldFrame","Base.PibeM3GTRSpoiler3","Base.PibeDakarSnorkel2","Base.PibeHiluxSnorkel2","Base.PibeLancerKitAPR3","Base.PibeLancerKitNFS3","Base.LC76RangerCarrier","Base.LC76RecoveryHitch","Base.LC76SideJerryRack",
+    "Base.P19AFenderRight3","Base.69camaroSpoiler0","Base.63beetleBodykit0","Base.80chevySunVisor2","Base.98stageaSpoiler3","Base.SS100fenderRear3","Base.ZNL50fenderFront","Base.91rangeMudflaps2","Base.92jeepYJSnorkel2","Base.79camaroSpoiler3","Base.FRNormalSideStep",
+    "Base.PibeChargerWing3","Base.PibeCivicSkirts1","Base.LC76JerryHolders","Base.P19AFenderLeft1","Base.P19AFenderLeft2","Base.P19ASpareMount1","Base.P19ASpareMount2","Base.91rangeSnorkel2","Base.ZNL50fenderRear","Base.ZNL50storageBox","Base.M923SpareMount1","Base.CUDASpoiler0",
+    "Base.KI5CamperAwning","Base.79camaroZ28Lip3","damnCraft.HubcapApoc","Base.PibeDakarSteps2","Base.93fordF350Visor","Base.LC76FireCarrier","Base.R32Sideskirts1","Base.R32Sideskirts2","Base.R32Sideskirts3","Base.M35A2Mudflaps1","Base.97BushMudflaps","Base.M1082Mudflaps2",
+    "Base.FRFenderSkirt1","Base.FRFenderSkirt2","Base.FRFenderSkirt3","Base.PibeCivicWing1","Base.PibeH3Snorkel2","Base.PibeF40Flares1","Base.LC76DoorLadder","Base.LC76HiLiftJack","Base.LC76LimbRisers","Base.LC76UHFAntenna","Base.M923Mudflaps1","Base.FROldSideStep",
+    "Base.PibeH2Ladder2","Base.LC76BashPlate","Base.LC76LampGuard","Base.CUDASpoiler1","Base.M911Mudflaps","Base.W460Bodykit1","Base.W460BodykitM","Base.BigBullHorns","Base.W460SnorkelM","Base.PibeF40Wing1","Base.R32Spoiler0","Base.R32Spoiler1","Base.R32Spoiler2",
+    "Base.R32Spoiler3","Base.E150Divider","Base.ZNL50boxLid","Base.FRRoofTTop1","Base.FRRoofTTop2","Base.FRRoofTTop3","Base.W460Extra2",
   }
 
   VRO.PartLists.Hubcaps_All = {
@@ -622,11 +624,11 @@ VRO.PartLists = VRO.PartLists or {}
     "Base.AxleModernTire2","Base.85gmBbodyTire5b","Base.93corvetteTire3","Base.84corvetteTire3","Base.70ChevelleTire3","Base.PibeAmarokTire2","Base.PibeFalconTire1","Base.PibeRaptorTire2","Base.04dodgeRamTire2","Base.70buickGSXTire3","Base.79camaroAPTire2","Base.93fordF450Tire2",
     "Base.OldScooterTire","Base.KZ1KmodernTire","Base.KZ1KnormalTire","Base.Shubert38Tire1","Base.BuggyTireRear3","Base.89trooperTire2","Base.93townCarTire1","Base.63vwStockTire1","Base.1988fuegoTire3","Base.90bmwE30mTire3","Base.85gmBbodyTire0","Base.85gmBbodyTire1",
     "Base.85gmBbodyTire2","Base.85gmBbodyTire3","Base.85gmBbodyTire4","Base.85gmBbodyTire5","Base.85gmBbodyTire6","Base.91fordLTDTire1","Base.V100AxleSmall2","Base.DoubleOldTire2","Base.BushmasterTire","Base.69chargerTire3","Base.95imprezaTire3","Base.85gmBbodyTire7",
-    "Base.OldOffroadTire","Base.PibeF40TireLB1","Base.PibeHiluxTire2","Base.PibeM3GTRTire3","Base.70olds422Tire3","Base.85clubManTire1","Base.LassiterTire1","Base.fordCVPITire1","Base.CamaroSStire3","Base.67gt500eTire3","Base.90bmwE30Tire3","Base.84jeepXJTire2","Base.ECTO1tire1",
-    "Base.92jeepYJTire2","Base.98stageaTire3","Base.Tire_8_LugsB2","Base.Tire_8_LugsC2","Base.69miniTirePS1","Base.79camaroTire3","Base.90gmcOEMTire1","Base.PibeM5CSTire3","Base.DodgeRTtire3","Base.VN125oldTire","Base.PotomacTire1","Base.SS100oldTire","Base.ZNL50oldTire",
-    "Base.91rangeTire2","Base.67gt500Tire3","Base.AxleOldTire2","Base.U1550LWheel2","Base.Tire_8_Lugs2","Base.ClassicTire1","Base.ClassicTire2","Base.ClassicTire3","Base.PibeTRXTire2","Base.NormalTire1","Base.ModernTire1","Base.NormalTire2","Base.ModernTire2","Base.NormalTire3",
-    "Base.ModernTire3","Base.NormalTire8","Base.ModernTire8","Base.OldCartTire","Base.KZ1KoldTire","Base.FuturaTire3","Base.CulverTire1","Base.69miniTire1","Base.PibeH2Tire2","Base.PibeH3Tire2","Base.ECTO1tire2","Base.CivicTire1","Base.V100Tires2","Base.M35Wheel2",
-    "Base.E150Tire2","Base.NivaTire1","Base.CUDAtire3","Base.113hTire1","Base.V100Tire1","Base.V100Tire2","Base.V100Tire3","Base.V100Axle2","Base.V101Tire2","Base.V102Tire2","Base.V103Tire2","Base.V103Axle2","Base.M113Tire8","Base.BRDM2Tire","Base.M923Axle2","Base.M12CTire2",
-    "Base.OldTire2","Base.OldTire3","Base.OldTire8","Base.R32Tire0","Base.R32Tire1","Base.R32Tire2","Base.R32TireA","Base.M12Tire2",
+    "Base.OldOffroadTire","Base.PibeF40TireLB1","Base.PibeHiluxTire2","Base.PibeM3GTRTire3","Base.70olds422Tire3","Base.85clubManTire1","Base.LC76SteelTyre2","Base.LassiterTire1","Base.fordCVPITire1","Base.CamaroSStire3","Base.67gt500eTire3","Base.90bmwE30Tire3","Base.M35Wheel2",
+    "Base.84jeepXJTire2","Base.92jeepYJTire2","Base.98stageaTire3","Base.Tire_8_LugsB2","Base.Tire_8_LugsC2","Base.69miniTirePS1","Base.79camaroTire3","Base.90gmcOEMTire1","Base.PibeM5CSTire3","Base.DodgeRTtire3","Base.VN125oldTire","Base.PotomacTire1","Base.SS100oldTire",
+    "Base.ZNL50oldTire","Base.91rangeTire2","Base.67gt500Tire3","Base.AxleOldTire2","Base.U1550LWheel2","Base.Tire_8_Lugs2","Base.ClassicTire1","Base.ClassicTire2","Base.ClassicTire3","Base.PibeTRXTire2","Base.NormalTire1","Base.ModernTire1","Base.NormalTire2","Base.ModernTire2",
+    "Base.NormalTire3","Base.ModernTire3","Base.NormalTire8","Base.ModernTire8","Base.OldCartTire","Base.KZ1KoldTire","Base.FuturaTire3","Base.CulverTire1","Base.69miniTire1","Base.PibeH2Tire2","Base.PibeH3Tire2","Base.ECTO1tire1","Base.ECTO1tire2","Base.CivicTire1",
+    "Base.V100Tires2","Base.E150Tire2","Base.NivaTire1","Base.CUDAtire3","Base.113hTire1","Base.V100Tire1","Base.V100Tire2","Base.V100Tire3","Base.V100Axle2","Base.V101Tire2","Base.V102Tire2","Base.V103Tire2","Base.V103Axle2","Base.M113Tire8","Base.BRDM2Tire","Base.M923Axle2",
+    "Base.M12CTire2","Base.OldTire2","Base.OldTire3","Base.OldTire8","Base.R32Tire0","Base.R32Tire1","Base.R32Tire2","Base.R32TireA","Base.M12Tire2",
   }
 return VRO.PartLists

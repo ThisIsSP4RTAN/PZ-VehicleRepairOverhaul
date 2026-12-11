@@ -143,7 +143,9 @@ VROPartScanner.EXCLUDE_KEYWORDS = {
   "SignTripodGunW",
   "SignTripodHomeW",
   "SignTripodMechW",
-  "SignTripodMedW"
+  "SignTripodMedW",
+  "LC76FossoilTank",
+  "LC76RoofTent",
 }
 
 -- If true, also match DisplayName (if available). FullType matching is always on.
