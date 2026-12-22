@@ -28,7 +28,14 @@ local HIDE_BY_NAME = {
     "Fix Fender Skirt",          -- FR
     "Fix Side Step Welding",     -- FR
     "Fix Side Step",             -- FR
-    "Fix Roll Bars Welding",     -- FR     
+    "Fix Roll Bars Welding",     -- FR
+    "JB_RepairSaddle",
+    "JB_RepairExhaust",
+    "JB_RepairTank",
+    "JB_RepairSuspension",
+    "JB_RepairBrakes",
+    "JB_RepairBattery",
+    "JB_RepairGuards",
 }
 
 -- Optional: also ALWAYS hide by required item fullType(s)
