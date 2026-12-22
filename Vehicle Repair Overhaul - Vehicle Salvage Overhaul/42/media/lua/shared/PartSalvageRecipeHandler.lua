@@ -162,7 +162,7 @@ local function injectAllRecipeInputsOnce()
   )
 
   injectRecipeInputs("SalvageVehicleSeats",
-    { "@CarSeat_All", "VRO.recipefiller" }
+    { "@CarSeat_All", "@CarSeatSmall_All", "VRO.recipefiller" }
   )
 
   injectRecipeInputs("SalvageVehicleTires",
@@ -180,10 +180,7 @@ local function injectAllRecipeInputsOnce()
   )
 
   injectRecipeInputs("SalvageVehicleSaddlebags",
-    { "Base.ATAMotoBagBMW1", "Base.ATAMotoBagBMW2", "Base.ATAMotoHarleyBag",
-      "Base.ATAMotoHarleyHolster", "Base.SS100topbag3", "Base.90pierceArrowHoses",
-      "Base.FireDeptHosesMedium", "VRO.recipefiller"
-    }
+    { "@SaddlebagsSoft_All", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium", "VRO.recipefiller" }
   )
 
   injectRecipeInputs("SalvageHardVehicleSaddlebags",

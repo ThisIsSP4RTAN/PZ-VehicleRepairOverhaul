@@ -147,6 +147,14 @@ VROPartScanner.EXCLUDE_KEYWORDS = {
   "LC76FossoilTank",
   "LC76RoofTent",
   "89batmobileArmor",
+  "RearRack",
+  "RearRackCanvas",
+  "RearRackHard",
+  "RearRackLeather",
+  "RearRackTouring",
+  "MilkCrate",
+  "BedrollSack",
+  "BurlapSack",
 }
 
 -- If true, also match DisplayName (if available). FullType matching is always on.

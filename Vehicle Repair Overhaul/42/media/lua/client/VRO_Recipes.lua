@@ -1057,7 +1057,7 @@ return {
 
     {
       name = "Fix Car seat",
-      require = { "@CarSeat_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1", "Base.ATAMotoBagBMW1", "Base.ATAMotoBagBMW2", "Base.ATAMotoHarleyBag", "Base.ATAMotoHarleyHolster", "Base.SS100topbag3", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium" },
+      require = { "@CarSeat_All", "@SaddlebagsSoft_All", "@CarSeatSmall_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1", "JohnsonsBikes.BedrollSack", "JohnsonsBikes.BurlapSack", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium" },
       globalItem = nil,
       conditionModifier = 0.5,
       anim = "VehicleWorkOnMid",
@@ -1075,7 +1075,7 @@ return {
 
     {
       name = "Fix Car seat 1",
-      require = { "@CarSeat_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1", "Base.ATAMotoBagBMW1", "Base.ATAMotoBagBMW2", "Base.ATAMotoHarleyBag", "Base.ATAMotoHarleyHolster", "Base.SS100topbag3", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium" },
+      require = { "@CarSeat_All", "@SaddlebagsSoft_All", "@CarSeatSmall_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1", "JohnsonsBikes.BedrollSack", "JohnsonsBikes.BurlapSack", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium" },
       globalItems = {
         { tags = { "Scissors", "SharpKnife" }, consume = false, flags = { "IsNotDull", "MayDegradeLight" } },
         { tag = "Thread", uses = 3, consume = true },
@@ -2132,7 +2132,7 @@ return {
 
     {
       name = "Fix Panels Welding",
-      require = { "@Panels_All", "DAMNBarrier", "Turrent" },
+      require = { "@Panels_All", "DAMNBarrier", "Turrent", "JohnsonsBikes.RearRack", "JohnsonsBikes.RearRackCanvas", "JohnsonsBikes.RearRackHard", "JohnsonsBikes.RearRackLeather", "JohnsonsBikes.RearRackTouring" },
       globalItem = { item = "Base.BlowTorch", uses = 3, consume = true },
       conditionModifier = 0.9,
       equip = { primary = "Base.BlowTorch", showModel = true, wearTag = "WeldingMask" },
@@ -2154,7 +2154,7 @@ return {
 
     {
       name = "Fix Panels",
-      require = { "@Panels_All", "DAMNBarrier", "Turrent" },
+      require = { "@Panels_All", "DAMNBarrier", "Turrent", "JohnsonsBikes.RearRack", "JohnsonsBikes.RearRackCanvas", "JohnsonsBikes.RearRackHard", "JohnsonsBikes.RearRackLeather", "JohnsonsBikes.RearRackTouring" },
       globalItem = { item = "Base.Screws", uses = 5, consume = true },
       conditionModifier = 0.6,
       equip = { primaryTag = "Screwdriver", flags = { "MayDegradeLight" }, showModel = true },
@@ -2177,7 +2177,7 @@ return {
 
     {
       name = "Fix Panels 1",
-      require = { "@Panels_All", "DAMNBarrier", "Turrent" },
+      require = { "@Panels_All", "DAMNBarrier", "Turrent", "JohnsonsBikes.RearRack", "JohnsonsBikes.RearRackCanvas", "JohnsonsBikes.RearRackHard", "JohnsonsBikes.RearRackLeather", "JohnsonsBikes.RearRackTouring", "JohnsonsBikes.MilkCrate" },
       globalItem = nil,
       conditionModifier = 0.4,
       anim = "VehicleWorkOnMid",
