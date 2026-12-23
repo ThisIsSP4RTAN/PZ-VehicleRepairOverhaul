@@ -146,7 +146,6 @@ VROPartScanner.EXCLUDE_KEYWORDS = {
   "SignTripodMedW",
   "LC76FossoilTank",
   "LC76RoofTent",
-  "89batmobileArmor",
   "RearRack",
   "RearRackCanvas",
   "RearRackHard",

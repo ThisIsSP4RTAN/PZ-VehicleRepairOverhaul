@@ -398,7 +398,7 @@ return {
 
     {
       name = "Fix Military Hood Welding",
-      require = "@MilitaryHood_All",
+      require = { "@MilitaryHood_All", "Base.89batmobileArmor" },
       globalItem = { item = "Base.BlowTorch", uses = 4, consume = true },
       conditionModifier = 1.2,
       equip = { primary = "Base.BlowTorch", showModel = true, wearTag = "WeldingMask" },
@@ -430,7 +430,7 @@ return {
 
     {
       name = "Fix Military Hood",
-      require = "@MilitaryHood_All",
+      require = { "@MilitaryHood_All", "Base.89batmobileArmor" },
       globalItem = { item = "Base.Screws", uses = 16, consume = true },
       conditionModifier = 0.7,
       equip = { primaryTag = "Screwdriver", flags = { "MayDegradeLight" }, showModel = true },
@@ -1057,7 +1057,7 @@ return {
 
     {
       name = "Fix Car seat",
-      require = { "@CarSeat_All", "@SaddlebagsSoft_All", "@CarSeatSmall_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1", "JohnsonsBikes.BedrollSack", "JohnsonsBikes.BurlapSack", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium" },
+      require = { "@CarSeat_All", "@SaddlebagsSoft_All", "@CarSeatSmall_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1", "JohnsonsBikes.BedrollSack", "JohnsonsBikes.BurlapSack", "LC76RoofTent", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium" },
       globalItem = nil,
       conditionModifier = 0.5,
       anim = "VehicleWorkOnMid",
@@ -1075,7 +1075,7 @@ return {
 
     {
       name = "Fix Car seat 1",
-      require = { "@CarSeat_All", "@SaddlebagsSoft_All", "@CarSeatSmall_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1", "JohnsonsBikes.BedrollSack", "JohnsonsBikes.BurlapSack", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium" },
+      require = { "@CarSeat_All", "@SaddlebagsSoft_All", "@CarSeatSmall_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1", "JohnsonsBikes.BedrollSack", "JohnsonsBikes.BurlapSack", "LC76RoofTent", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium" },
       globalItems = {
         { tags = { "Scissors", "SharpKnife" }, consume = false, flags = { "IsNotDull", "MayDegradeLight" } },
         { tag = "Thread", uses = 3, consume = true },
@@ -1100,7 +1100,7 @@ return {
 
     {
       name = "Fix Car seat 2",
-      require = {"@CarSeat_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1" },
+      require = { "@CarSeat_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1" },
       globalItems = {
         { tags = { "Scissors", "SharpKnife" }, consume = false, flags = { "IsNotDull", "MayDegradeLight" } },
         { tag = "Thread", uses = 4, consume = true },
@@ -1125,7 +1125,7 @@ return {
 
     {
       name = "Fix Car seat 3",
-      require = {"@CarSeat_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1" },
+      require = { "@CarSeat_All", "SeatRearLeft", "SeatRearRight", "Base.69miniMrBChair1" },
       globalItem = { item = "Base.NutsBolts", uses = 6, consume = true },
       conditionModifier = 0.6,
       equip = { primaryTag = "Wrench", flags = { "MayDegradeLight" }, showModel = false },
@@ -2220,7 +2220,7 @@ return {
     },
 
     {
-      name = "Fix Tank Containers",
+      name = { "Fix Tank Containers", "LC76FossoilTank" },
       require = "@TankContainers_All",
       globalItem = { item = "Base.BlowTorch", uses = 4, consume = true },
       conditionModifier = 1.0,
