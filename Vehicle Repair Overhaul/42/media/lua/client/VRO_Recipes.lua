@@ -2063,7 +2063,7 @@ return {
 
     {
       name = "Fix SoftTops",
-      require = { "@SoftTops_All", "Base.LC76RoofTent" },
+      require = { "@SoftTops_All", "Base.LC76RoofTent", "Base.91chevyLuminaFrontSideMesh3" },
       globalItems = {
         { tags = { "Scissors", "SharpKnife" }, consume = false, flags = { "IsNotDull", "MayDegradeLight" } },
         { tag = "Thread", uses = 4, consume = true },
@@ -2089,7 +2089,7 @@ return {
 
     {
       name = "Fix SoftTops 1",
-      require = { "@SoftTops_All", "Base.LC76RoofTent" },
+      require = { "@SoftTops_All", "Base.LC76RoofTent", "Base.91chevyLuminaFrontSideMesh3" },
       globalItems = {
         { tags = { "Scissors", "SharpKnife" }, consume = false, flags = { "IsNotDull", "MayDegradeLight" } },
         { tag = "Thread", uses = 3, consume = true },

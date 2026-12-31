@@ -154,6 +154,7 @@ VROPartScanner.EXCLUDE_KEYWORDS = {
   "MilkCrate",
   "BedrollSack",
   "BurlapSack",
+  "89batmobileArmor",
 }
 
 -- If true, also match DisplayName (if available). FullType matching is always on.

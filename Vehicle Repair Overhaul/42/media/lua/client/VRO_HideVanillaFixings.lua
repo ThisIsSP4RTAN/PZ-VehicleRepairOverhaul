@@ -132,6 +132,7 @@ local HIDE_BY_NAME = {
     "Fix 86 Oshkosh P19A Bumper Welding",
     "Fix 89 Batmobile Armor Welding",
     "Fix BigTank Welding",
+    "91chevyLuminaFrontSideMesh3",
 }
 
 -- Optional: also ALWAYS hide by required item fullType(s)

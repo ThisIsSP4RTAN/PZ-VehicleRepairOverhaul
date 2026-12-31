@@ -180,7 +180,7 @@ local function injectAllRecipeInputsOnce()
   )
 
   injectRecipeInputs("SalvageVehicleSaddlebags",
-    { "@SaddlebagsSoft_All", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium", "VRO.recipefiller" }
+    { "@SaddlebagsSoft_All", "Base.90pierceArrowHoses", "Base.FireDeptHosesMedium", "Base.91chevyLuminaFrontSideMesh3", "VRO.recipefiller" }
   )
 
   injectRecipeInputs("SalvageHardVehicleSaddlebags",
